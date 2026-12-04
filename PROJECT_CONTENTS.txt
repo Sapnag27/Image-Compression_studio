@@ -1,0 +1,5 @@
+FIXED EDITION: Image Compression Studio using SVD
+Important fix: uses svd_engine.py instead of compression.py to avoid Python module-name collision.
+Run: python3 -m venv .venv (or python3.12 -m venv .venv)
+Then: source .venv/bin/activate && pip install -r requirements.txt
+Start: python -m streamlit run app.py
